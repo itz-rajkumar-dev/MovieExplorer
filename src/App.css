@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+body{
+    background:#0f172a;
+}
+
+.hero{
+    padding:80px 0;
+}
+
+.min-vh-75{
+    min-height:75vh;
+}
+
+.movie-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.movie-card img{
+    height:350px;
+    object-fit:cover;
+}
+
+.movie-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.movie-card{
+
+    background:#1e293b;
+
+    color:white;
+
+    border:none;
+
+    transition:.4s;
+
+}
+
+.movie-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.5);
+
+}
+
+.movie-card img{
+
+    height:380px;
+
+    object-fit:cover;
+
+}
+
+.btn-outline-warning:hover{
+
+    color:black;
+
+}
+
+input{
+
+    border-radius:12px 0 0 12px !important;
+
+}
+
+.input-group button{
+
+    border-radius:0 12px 12px 0 !important;
+
+}
+
+body{
+    background:#0f172a;
+}
+
+.navbar-brand{
+    letter-spacing:1px;
+}
+
+.nav-link{
+    color:white !important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#ffc107;
+}
+
+footer{
+    background:#111827;
+}
+
+footer ul li{
+    margin-bottom:10px;
+}
+
+footer a{
+    transition:.3s;
+}
+
+footer a:hover{
+    color:#ffc107 !important;
+}
+
+footer i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+footer i:hover{
+    color:#ffc107;
+    transform:scale(1.2);
+}
+.movie-card{
+
+    background:#1e293b;
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+}
+
+.movie-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.5);
+
+}
+
+.movie-card img{
+
+    height:380px;
+
+    object-fit:cover;
+
+}
+
+.card-title{
+
+    font-size:18px;
+
+}
+
+.movie-card{
+    transition:.3s;
+    border:none;
+    overflow:hidden;
+}
+
+.movie-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+.hero{
+    background:#0f172a;
+    color:white;
+    padding:80px 0;
+}
